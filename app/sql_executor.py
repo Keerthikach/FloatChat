@@ -7,7 +7,7 @@ import psycopg2
 from psycopg2.extras import RealDictCursor 
 from dotenv import load_dotenv
 
-load_dotenv(dotenv_pat="C:\\Users\keert\mcp_mvp\.env") 
+load_dotenv(dotenv_path="C:\\Users\keert\mcp_mvp\.env") 
 
 DATABASE_URL = os.getenv("DATABASE_URL")
 _SELECT_RE = re.compile(r"^\s*select\b", re.IGNORECASE)
